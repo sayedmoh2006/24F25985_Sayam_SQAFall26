@@ -9,7 +9,7 @@ menu = {
 total = 0.0
 
 while True:
-    print("\nDar Alwan Restaurant Menu")
+    print("\nHuQQabaz Restaurant Menu")
 
     for number, item in menu.items():
         print(number, "-", item[0], "-", item[1], "OMR")
